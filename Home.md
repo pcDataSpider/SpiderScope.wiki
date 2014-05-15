@@ -1,0 +1,1 @@
+Welcome to the SpiderScope - an open-source application written in Python to control a data-acquisition module from a personal computer through a USB link.
