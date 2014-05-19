@@ -6,11 +6,11 @@
 
 2 Unzip the archive to your desired install directory. This can be anywhere on your computer.
 
-3 Double click on XXXXX.exe to run the software.
+3 Double click on DataSpider.exe to run the software.
 
 #####Create a Shortcut
 
-1 Right click on XXXXX.exe
+1 Right click on DataSpider.exe
 
 2 Select "Create Shortcut"
 
@@ -20,17 +20,19 @@
 
 ###Other Platforms
 
-1 Install Python 2.7. Instructions for each platform can be found on the official [Python website]().
+1 Install Python 2.7. Instructions for each platform can be found on the official [Python website](https://www.python.org/download/releases/2.7.6/).
 
-2 Install wxPython. Instructions for each platform can be found on the official [wxPython website]()
+2 Install wxPython. Instructions for each platform can be found on the official [wxPython website](http://www.wxpython.org/download.php)
 
-3 Install SciPy. Instructions for each platform can be found on the official [SciPy website]()
+3 Install PySerial. Instructions for each platform can be found on the official [PySerial website](http://pyserial.sourceforge.net/pyserial.html)
 
-4 Clone the SpiderScope repository to your computer. ("Download ZIP" button on github)
+4 Install NumPy. Instructions for each platform can be found on the official [NumPy website](http://www.numpy.org/)
+
+5 Clone the SpiderScope repository to your computer. ("Download ZIP" button on github)
 
 6 If you downloaded the repository as a .ZIP archive, extract the files
 
-5 open the file "main.py" with Python 2.7 to run the software. This step differs for each platform. For help see [XXXXX]()
+7 open the file "main.py" with Python 2.7 to run the software. This step differs for each platform.
 
 ###Plugins
 
