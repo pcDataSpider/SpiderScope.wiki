@@ -16,7 +16,7 @@
 ###Other Platforms
 
 1. Install Python 2.7. Instructions for each platform can be found on the official [Python website](https://www.python.org/download/releases/2.7.6/).
-2. Install wxPython. Instructions for each platform can be found on the official [wxPython website](http://www.wxpython.org/download.php)
+2. Install wxPython. Instructions for each platform can be found on the official [wxPython website](http://www.wxpython.org/download.php) (Be sure to get the version for python 2.7)
 3. Install PySerial. Instructions for each platform can be found on the official [PySerial website](http://pyserial.sourceforge.net/pyserial.html)
 4. Install NumPy. Instructions for each platform can be found on the official [NumPy website](http://www.numpy.org/)
 5. Clone the SpiderScope repository to your computer. ("Download ZIP" button on github)
