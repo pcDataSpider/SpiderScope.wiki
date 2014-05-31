@@ -2,7 +2,7 @@
 
 ###Windows
 
-1. Download the zip archive from [here]()
+1. Download the zip archive from ~~[here]()~~
 2. Unzip the archive to your desired install directory. This can be anywhere on your computer.
 3. Double click on DataSpider.exe to run the software.
 
