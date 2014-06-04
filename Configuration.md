@@ -3,7 +3,7 @@
 The SpiderScope is configurable through the file "config.txt" in the installation directory. If this file does not exist, all default options are used. Each option should be on its own line, in the form
 `OPTIONNAME=VALUE`
 
-`VALUE` can represent a string, number, or boolean. Boolean values are either "True" or "False". The configuration file is case insensitive. Lines beginning with # or ; are ignored and can be used for comments.
+`VALUE` can represent a string, number, or boolean. Boolean values are either "True" or "False". The configuration file is case insensitive. Lines beginning with # or ; are ignored and can be used for comments. Leading whitespace is removed.
 
 ## Configuration Options
 |Option Name|Default Value|Description|
