@@ -3,7 +3,7 @@
 The SpiderScope is configurable through the file "config.txt" in the installation directory. If this file does not exist, all default options are used. Each option should be on its own line, in the form
 `OPTIONNAME=VALUE`
 
-Lines beginning with # or ; are ignored and can be used for comments.
+`VALUE` can represent a string, number, or boolean. Boolean values are either "True" or "False". The configuration file is case insensitive. Lines beginning with # or ; are ignored and can be used for comments.
 
 ## Configuration Options
 |Option Name|Default Value|Description|
@@ -19,7 +19,7 @@ Lines beginning with # or ; are ignored and can be used for comments.
 | log_msg| True| log all messages back and forth. (not streams)|
 | log_buffer| False| log the entire buffer anytime there is at least one packet|
 | log_parsing| False| log the parsing process|
-| log_bad_checksum| False| log all bad checksums|
+| log_bad_checksum| False| log all bad checksums (does not work if ignore_checksum is True)|
 | debug_points| False| add debug information about points (for graph tools/recordings)|
 | debug_dialog| False| Show dialog on debug packet|
 | baud| 115200|baud rate|
