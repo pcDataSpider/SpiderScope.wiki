@@ -10,9 +10,9 @@ Lines beginning with # or ; are ignored and can be used for comments.
 |---|---|---|
 | plugin_dir| plugins| Directory to look for plugins|
 | progress_precision| 25| Precision of progressbars. Determines how many steps the progress bar takes before completion.|
-| file| log.txt|which file to log to|
-| console| True|log to the console or not|
-| log_sync| False|log information about sync packets|
+| file| log.txt| which file to log to|
+| console| False| log to the console|
+| log_sync| False| log information about sync packets|
 | log_points| False| log every data point|
 | log_stream| False| log every stream packet|
 | log_control| False| log every control packet|
