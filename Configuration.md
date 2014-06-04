@@ -3,9 +3,6 @@
 The SpiderScope is configurable through the file "config.txt" in the installation directory. If this file does not exist, all default options are used. Each option should be in the form
 `OPTIONNAME=VALUE`
 
-Options can be divided into sections, although it is not nessasary. To create a new section, add a new section header. ex:
-`[SECTION NAME]`
-
 ## Configuration Options
 |Option Name|Default Value|Description|
 |---|---|---|
