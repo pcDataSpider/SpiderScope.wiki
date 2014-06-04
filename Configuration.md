@@ -1,7 +1,9 @@
 # Configuration
 
-The SpiderScope is configurable through the file "config.txt" in the installation directory. If this file does not exist, all default options are used. Each option should be in the form
+The SpiderScope is configurable through the file "config.txt" in the installation directory. If this file does not exist, all default options are used. Each option should be on its own line, in the form
 `OPTIONNAME=VALUE`
+
+Lines beginning with # or ; are ignored and can be used for comments.
 
 ## Configuration Options
 |Option Name|Default Value|Description|
