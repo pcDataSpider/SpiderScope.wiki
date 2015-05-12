@@ -32,4 +32,4 @@
 
 ### Notes
 
-* due to regressions in the wxPython library, version wxPython 3.0.2 is unsupported. All code has been verified to work with version 2.8.12.1, which can be downloaded from wxPython's sourceforge page. Newer versions may work, however they have not been verified.
+* due to regressions in the wxPython library, version wxPython 3.0.2 is unsupported. All code has been verified to work with version 2.8.12.1, which can be downloaded by visiting wxPython's [sourceforge page](http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/) and selecting the correct installer for your machine. Newer versions may work, however they have not been verified.
