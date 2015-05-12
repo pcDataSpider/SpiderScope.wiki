@@ -29,3 +29,7 @@
 2. Place any add-on modules into this new directory. 
 3. Restart the Spider Scope software, or go to File -> Reload Plugins
 4. Your plugin should now appear in the toolbar. The toolbar is organized based on the directory structure of the Plugins folder, with top level files apearing directly on the toolbar. 
+
+### Notes
+
+* due to regressions in the wxPython library, version wxPython 3.0.2 is unsupported. All code has been verified to work with version 2.8.12.1, which can be downloaded from wxPython's sourceforge page. Newer versions may work, however they have not been verified.
